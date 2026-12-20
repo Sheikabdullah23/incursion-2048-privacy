@@ -3,26 +3,96 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="icon.png">
 <title>Incursion 2048 - Privacy Policy</title>
 <style>
-  body { font-family: system-ui, sans-serif; line-height: 1.6; max-width: 42rem;
-         margin: 0 auto; padding: 1.5rem; }
-  h1 { line-height: 1.25; }
+  :root { color-scheme: dark; }
+  html { background: #0F0E24; }
+  body { margin: 0; font-family: system-ui, sans-serif; line-height: 1.65;
+         color: #E4E2F5; }
+  .sky { position: fixed; inset: 0; z-index: -1; background:
+    radial-gradient(circle at 50% 20%, #26215C, #0F0E24 75%); }
+  .sky::after { content: ""; position: absolute; inset: 0; background-image:
+    radial-gradient(1.2px 1.6px at 277px 104px, rgba(255,255,255,0.35) 50%, transparent 100%),
+    radial-gradient(1.8px 1.2px at 19px 323px, rgba(255,255,255,0.33) 50%, transparent 100%),
+    radial-gradient(1.2px 1.6px at 164px 170px, rgba(255,255,255,0.41) 50%, transparent 100%),
+    radial-gradient(1.9px 1.1px at 48px 261px, rgba(255,255,255,0.65) 50%, transparent 100%),
+    radial-gradient(1.6px 1.4px at 225px 279px, rgba(255,255,255,0.60) 50%, transparent 100%),
+    radial-gradient(1.8px 1.2px at 313px 209px, rgba(255,255,255,0.41) 50%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 79px 267px, rgba(255,255,255,0.30) 50%, transparent 100%),
+    radial-gradient(1.1px 1.6px at 115px 270px, rgba(255,255,255,0.38) 50%, transparent 100%),
+    radial-gradient(1.4px 1.9px at 6px 90px, rgba(255,255,255,0.46) 50%, transparent 100%),
+    radial-gradient(1.2px 1.7px at 228px 303px, rgba(255,255,255,0.38) 50%, transparent 100%),
+    radial-gradient(1.2px 1.4px at 51px 281px, rgba(255,255,255,0.33) 50%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 95px 387px, rgba(255,255,255,0.55) 50%, transparent 100%),
+    radial-gradient(1.8px 1.2px at 160px 334px, rgba(255,255,255,0.26) 50%, transparent 100%),
+    radial-gradient(1.7px 1.9px at 253px 148px, rgba(255,255,255,0.55) 50%, transparent 100%),
+    radial-gradient(1.1px 1.4px at 193px 220px, rgba(255,255,255,0.37) 50%, transparent 100%),
+    radial-gradient(1.0px 1.4px at 269px 341px, rgba(255,255,255,0.43) 50%, transparent 100%),
+    radial-gradient(1.6px 1.6px at 133px 307px, rgba(255,255,255,0.42) 50%, transparent 100%),
+    radial-gradient(1.4px 1.4px at 120px 160px, rgba(255,255,255,0.26) 50%, transparent 100%),
+    radial-gradient(1.7px 1.4px at 109px 78px, rgba(255,255,255,0.43) 50%, transparent 100%),
+    radial-gradient(1.9px 1.6px at 366px 56px, rgba(255,255,255,0.45) 50%, transparent 100%),
+    radial-gradient(1.8px 1.9px at 99px 83px, rgba(255,255,255,0.61) 50%, transparent 100%),
+    radial-gradient(1.2px 1.6px at 137px 107px, rgba(255,255,255,0.33) 50%, transparent 100%),
+    radial-gradient(1.9px 1.4px at 241px 69px, rgba(255,255,255,0.39) 50%, transparent 100%),
+    radial-gradient(1.4px 1.2px at 141px 98px, rgba(255,255,255,0.45) 50%, transparent 100%),
+    radial-gradient(1.8px 1.5px at 268px 148px, rgba(255,255,255,0.50) 50%, transparent 100%),
+    radial-gradient(1.3px 1.4px at 318px 66px, rgba(255,255,255,0.27) 50%, transparent 100%),
+    radial-gradient(2.0px 1.8px at 90px 133px, rgba(255,255,255,0.35) 50%, transparent 100%),
+    radial-gradient(1.6px 1.3px at 66px 94px, rgba(255,255,255,0.59) 50%, transparent 100%),
+    radial-gradient(1.1px 1.6px at 309px 44px, rgba(255,255,255,0.63) 50%, transparent 100%),
+    radial-gradient(1.2px 1.7px at 227px 217px, rgba(255,255,255,0.56) 50%, transparent 100%),
+    radial-gradient(1.4px 1.4px at 284px 327px, rgba(255,255,255,0.45) 50%, transparent 100%),
+    radial-gradient(1.7px 1.4px at 376px 237px, rgba(255,255,255,0.57) 50%, transparent 100%),
+    radial-gradient(1.5px 1.3px at 30px 166px, rgba(255,255,255,0.45) 50%, transparent 100%),
+    radial-gradient(2.0px 2.0px at 280px 49px, rgba(255,255,255,0.51) 50%, transparent 100%),
+    radial-gradient(1.7px 1.4px at 219px 170px, rgba(255,255,255,0.52) 50%, transparent 100%),
+    radial-gradient(1.7px 1.9px at 336px 56px, rgba(255,255,255,0.58) 50%, transparent 100%),
+    radial-gradient(1.5px 1.6px at 283px 21px, rgba(255,255,255,0.33) 50%, transparent 100%),
+    radial-gradient(1.3px 1.6px at 88px 187px, rgba(255,255,255,0.53) 50%, transparent 100%),
+    radial-gradient(1.1px 1.6px at 31px 395px, rgba(255,255,255,0.50) 50%, transparent 100%),
+    radial-gradient(1.3px 1.3px at 30px 122px, rgba(255,255,255,0.41) 50%, transparent 100%);
+    background-size: 400px 400px; }
+  main { max-width: 42rem; margin: 0 auto; padding: 2rem 1rem 3rem; }
+  header { text-align: center; }
+  header img { width: 112px; height: 112px; border-radius: 24px;
+               box-shadow: 0 0 36px rgba(124,108,242,.6); }
+  h1 { color: #fff; line-height: 1.25; margin: 1rem 0 .25rem;
+       letter-spacing: .02em; }
+  .date { color: #A9A5D1; margin: 0 0 1.5rem; }
+  section { background: rgba(38,37,76,.85); border: 1px solid #3B3870;
+            border-radius: 16px; padding: .25rem 1.25rem; margin-bottom: 1rem; }
+  h2 { color: #B7ADFF; font-size: 1.15rem; }
+  li::marker { color: #7C6CF2; }
+  a { color: #9FD4FF; overflow-wrap: anywhere; }
+  footer { text-align: center; color: #A9A5D1; margin-top: 2rem; }
 </style>
 </head>
 <body>
+<div class="sky" aria-hidden="true"></div>
+<main>
+<header>
+<img src="icon.png" alt="Incursion 2048 icon">
 <h1>Incursion 2048: Privacy Policy</h1>
-<p>Effective date: 20 December 2026</p>
+<p class="date">Effective date: 20 December 2026</p>
+</header>
+
+<section>
 <p>Incursion 2048 is a puzzle game published by Noor Play ("we").
 This page explains what information is handled when you play.</p>
+</section>
 
+<section>
 <h2>What the game stores</h2>
 <p>Your current game, scores and settings are saved on your device. There are
 no accounts, and we do not collect this information or send it to servers of
 our own. Depending on your device settings, your phone's backup service may
 include it in your device backup. You can delete it by clearing the app's data
 or uninstalling the game.</p>
+</section>
 
+<section>
 <h2>Advertising</h2>
 <p>The game offers optional ads that you can choose to watch to continue a
 finished game. Ads are provided by Google AdMob. To deliver, measure and
@@ -38,7 +108,9 @@ ad. Google handles this information under its own policy:
 <a href="https://policies.google.com/technologies/partner-sites">How Google uses
 information from sites or apps that use its services</a> and the
 <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+</section>
 
+<section>
 <h2>Your choices</h2>
 <ul>
   <li>Where the law requires it, such as in the European Economic Area and the
@@ -47,18 +119,28 @@ information from sites or apps that use its services</a> and the
   <li>You can reset or delete your advertising ID, or limit ad personalisation,
   in your device's privacy settings.</li>
 </ul>
+</section>
 
+<section>
 <h2>Children</h2>
 <p>The game is not directed at children under 13, and we do not knowingly
 collect personal information from them. If you believe a child has provided
 personal information, contact us.</p>
+</section>
 
+<section>
 <h2>Changes</h2>
 <p>If this policy changes, the new version will appear on this page with a new
 effective date.</p>
+</section>
 
+<section>
 <h2>Contact</h2>
 <p>Questions or requests:
 <a href="mailto:sheikajmeer23@gmail.com">sheikajmeer23@gmail.com</a></p>
+</section>
+
+<footer>Noor Play</footer>
+</main>
 </body>
 </html>
